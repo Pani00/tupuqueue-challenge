@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-08T03:56:47.071608+00:00",
+  "generatedAt": "2026-12-08T15:11:29.040184+00:00",
   "ddragonVersion": "16.23.1",
   "players": [
     {
       "gameName": "DOMDRAVENXXX",
       "tagLine": "BLEED",
       "opggUrl": "https://op.gg/es/lol/summoners/las/DOMDRAVENXXX-BLEED",
-      "updatedAt": "2026-12-08T03:56:47.071608+00:00",
+      "updatedAt": "2026-12-08T15:11:29.040184+00:00",
       "stale": false,
       "baseline": {
         "tier": "SILVER",
@@ -35,11 +35,7 @@
           }
         ]
       },
-      "inGame": {
-        "championId": 81,
-        "gameLength": 39,
-        "gameQueueConfigId": 440
-      },
+      "inGame": null,
       "puuid": "3g4VM5ZY-uhAYMkPCqjsvWPrid_NGNrb8Fg7WRJW2YXPZeDxzDKHNQ44Gfa5dW8yluD8w53CjgNcPA",
       "profileIconId": 29,
       "summonerLevel": 40,
@@ -90,7 +86,7 @@
       "gameName": "pet girl",
       "tagLine": "εïз",
       "opggUrl": "https://op.gg/es/lol/summoners/las/pet%20girl-%CE%B5%C3%AF%D0%B7",
-      "updatedAt": "2026-12-08T03:56:47.071608+00:00",
+      "updatedAt": "2026-12-08T15:11:29.040184+00:00",
       "stale": false,
       "baseline": {
         "tier": "GOLD",
@@ -126,7 +122,7 @@
       "gameName": "i meow for him",
       "tagLine": "03 08",
       "opggUrl": "https://op.gg/es/lol/summoners/las/i%20meow%20for%20him-03%2008",
-      "updatedAt": "2026-12-08T03:56:47.071608+00:00",
+      "updatedAt": "2026-12-08T15:11:29.040184+00:00",
       "stale": false,
       "baseline": {
         "tier": null,
@@ -199,7 +195,7 @@
       "gameName": "baby kilo",
       "tagLine": "pxxr",
       "opggUrl": "https://op.gg/es/lol/summoners/las/baby%20kilo-pxxr",
-      "updatedAt": "2026-12-08T03:56:47.071608+00:00",
+      "updatedAt": "2026-12-08T15:11:29.040184+00:00",
       "stale": false,
       "baseline": {
         "tier": "SILVER",
@@ -235,7 +231,7 @@
       "gameName": "hyoudoe",
       "tagLine": "proxy",
       "opggUrl": "https://op.gg/es/lol/summoners/las/hyoudoe-proxy",
-      "updatedAt": "2026-12-08T03:56:47.071608+00:00",
+      "updatedAt": "2026-12-08T15:11:29.040184+00:00",
       "stale": false,
       "baseline": {
         "tier": "SILVER",
