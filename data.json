@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-09T13:09:14.813501+00:00",
+  "generatedAt": "2026-12-10T04:22:38.343777+00:00",
   "ddragonVersion": "16.24.1",
   "players": [
     {
       "gameName": "DOMDRAVENXXX",
       "tagLine": "BLEED",
       "opggUrl": "https://op.gg/es/lol/summoners/las/DOMDRAVENXXX-BLEED",
-      "updatedAt": "2026-12-09T13:09:14.813501+00:00",
+      "updatedAt": "2026-12-10T04:22:38.343777+00:00",
       "stale": false,
       "baseline": {
         "tier": "SILVER",
@@ -17,26 +17,30 @@
         "recordedAt": "2026-08-21T05:52:14.487275+00:00"
       },
       "pentakills": 1,
-      "lastMatchId": "LA2_1643051086",
+      "lastMatchId": "LA2_1643266698",
       "lastGame": {
         "win": false,
-        "championId": 27,
-        "championName": "Singed",
-        "kills": 10,
-        "deaths": 6,
-        "assists": 14,
-        "gameEndTimestamp": 1796793237630,
+        "championId": 98,
+        "championName": "Shen",
+        "kills": 6,
+        "deaths": 7,
+        "assists": 16,
+        "gameEndTimestamp": 1796872720138,
         "encountered": []
       },
-      "inGame": null,
+      "inGame": {
+        "championId": 24,
+        "gameLength": 660,
+        "gameQueueConfigId": 2400
+      },
       "puuid": "3g4VM5ZY-uhAYMkPCqjsvWPrid_NGNrb8Fg7WRJW2YXPZeDxzDKHNQ44Gfa5dW8yluD8w53CjgNcPA",
-      "profileIconId": 29,
+      "profileIconId": 6007,
       "summonerLevel": 42,
       "tier": "GOLD",
       "rank": "III",
-      "leaguePoints": 60,
+      "leaguePoints": 38,
       "wins": 32,
-      "losses": 52
+      "losses": 53
     },
     {
       "gameName": "PET OWNER XD",
@@ -79,7 +83,7 @@
       "gameName": "pet girl",
       "tagLine": "εïз",
       "opggUrl": "https://op.gg/es/lol/summoners/las/pet%20girl-%CE%B5%C3%AF%D0%B7",
-      "updatedAt": "2026-12-09T13:09:14.813501+00:00",
+      "updatedAt": "2026-12-10T04:22:38.343777+00:00",
       "stale": false,
       "baseline": {
         "tier": "GOLD",
@@ -115,7 +119,7 @@
       "gameName": "i meow for him",
       "tagLine": "03 08",
       "opggUrl": "https://op.gg/es/lol/summoners/las/i%20meow%20for%20him-03%2008",
-      "updatedAt": "2026-12-09T13:09:14.813501+00:00",
+      "updatedAt": "2026-12-10T04:22:38.343777+00:00",
       "stale": false,
       "baseline": {
         "tier": null,
@@ -188,7 +192,7 @@
       "gameName": "baby kilo",
       "tagLine": "pxxr",
       "opggUrl": "https://op.gg/es/lol/summoners/las/baby%20kilo-pxxr",
-      "updatedAt": "2026-12-09T13:09:14.813501+00:00",
+      "updatedAt": "2026-12-10T04:22:38.343777+00:00",
       "stale": false,
       "baseline": {
         "tier": "SILVER",
@@ -224,7 +228,7 @@
       "gameName": "hyoudoe",
       "tagLine": "proxy",
       "opggUrl": "https://op.gg/es/lol/summoners/las/hyoudoe-proxy",
-      "updatedAt": "2026-12-09T13:09:14.813501+00:00",
+      "updatedAt": "2026-12-10T04:22:38.343777+00:00",
       "stale": false,
       "baseline": {
         "tier": "SILVER",
